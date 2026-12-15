@@ -1,5 +1,5 @@
 {% set name = "starlette-admin" %}
-{% set version = "1.0.2" %}
+{% set version = "1.0.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/starlette_admin-{{ version }}.tar.gz
-  sha256: 4aa47fba5500c711e59ca44c2d137f871b2e09b386826f0e6c9d662e74e9ba5e
+  sha256: 991f31f0bbfa2544baf8e0b47edecbab0d677866de0d7a688747f77eb6a008cc
 
 build:
   noarch: python
